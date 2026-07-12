@@ -31,7 +31,6 @@ Software Engineering student at **Guru Nanak Institutions Technical Campus (GNIT
 - Full Stack Development
 - C# & .NET
 - Java
-- Python
 - AI & Machine Learning
 - SQL & MySQL
 - Problem Solving
