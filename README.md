@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&duration=3000&pause=1000&color=8A2BE2&center=true&vCenter=true&width=900&lines=Software+Engineering+Student;Full+Stack+Developer;AI+%26+Machine+Learning+Enthusiast;C%23+.NET+Developer;Open+to+Internships"/>
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&duration=3000&pause=1000&color=8A2BE2&center=true&vCenter=true&width=900&lines=Software+Engineering+Student;Full+Stack+Developer;DotNET+Developer;Open+to+Internships"/>
 </p>
 
 <p align="center">
@@ -31,15 +31,14 @@ Software Engineering student at **Guru Nanak Institutions Technical Campus (GNIT
 - Full Stack Development
 - C# & .NET
 - Java
-- AI & Machine Learning
-- SQL & MySQL
+- SQL 
 - Problem Solving
 
 **Open To**
 - Software Engineering Internship
 - Full Stack Development
 - .NET Development
-- AI/ML Projects
+  
 
 ---
 
@@ -48,17 +47,6 @@ Software Engineering student at **Guru Nanak Institutions Technical Campus (GNIT
 <p align="center">
 <img src="https://skillicons.dev/icons?i=java,cs,dotnet,python,html,css,js,mysql,git,github,vscode,visualstudio,eclipse"/>
 </p>
-
----
-
-# AI / ML Expertise
-
-| Domain | Proficiency | Details |
-|---------|------------|---------|
-| Machine Learning | Intermediate | Classification & Prediction |
-| NLP | Intermediate | Hate Speech Detection |
-| Python | Intermediate | ML implementation |
-| Data Processing | Intermediate | Cleaning & preprocessing |
 
 ---
 
@@ -112,7 +100,7 @@ Second Oasis Infobyte internship project.
 
 - AI Boost Participation
 - Google Developer Student Clubs (GDSC)
-- Salesforce Trailhead (In Progress)
+  
 
 ---
 
