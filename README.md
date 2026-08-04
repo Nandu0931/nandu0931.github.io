@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&duration=3000&pause=1000&color=8A2BE2&center=true&vCenter=true&width=900&lines=Software+Engineering+Student;Full+Stack+Developer;.NET+Developer;Open+to+Internships"/>
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&duration=3000&pause=1000&color=8A2BE2&center=true&vCenter=true&width=900&lines=Software+Engineering+Student;Full+Stack+Developer;AI+%26+Machine+Learning+Enthusiast;C%23+.NET+Developer;Open+to+Internships"/>
 </p>
 
 <p align="center">
@@ -31,25 +31,37 @@ Software Engineering student at **Guru Nanak Institutions Technical Campus (GNIT
 - Full Stack Development
 - C# & .NET
 - Java
-- SQL 
+- Python
+- AI & Machine Learning
+- SQL & MySQL
 - Problem Solving
 
 **Open To**
 - Software Engineering Internship
 - Full Stack Development
 - .NET Development
-  
+- AI/ML Projects
 
 ---
 
 # Tech Stack
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=java,cs,dotnet,html,css,js,mysql,git,github,vscode,eclipse"/>
+<img src="https://skillicons.dev/icons?i=java,cs,dotnet,python,html,css,js,mysql,git,github,vscode,visualstudio,eclipse"/>
 </p>
 
 ---
 
+# AI / ML Expertise
+
+| Domain | Proficiency | Details |
+|---------|------------|---------|
+| Machine Learning | Intermediate | Classification & Prediction |
+| NLP | Intermediate | Hate Speech Detection |
+| Python | Intermediate | ML implementation |
+| Data Processing | Intermediate | Cleaning & preprocessing |
+
+---
 
 # Featured Projects
 
@@ -108,12 +120,12 @@ Second Oasis Infobyte internship project.
 # GitHub Analytics
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Nandu0931&show_icons=true&theme=tokyonight&hide_border=true&cache_seconds=1800" />
-  <img height="170" src="https://streak-stats.demolab.com?user=Nandu0931&theme=tokyonight&hide_border=true" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Nandu0931&show_icons=true&theme=tokyonight"/>
+<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=Nandu0931&theme=tokyonight"/>
 </p>
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nandu0931&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&cache_seconds=1800" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nandu0931&layout=compact&theme=tokyonight"/>
 </p>
 
 ---
