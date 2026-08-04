@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&duration=3000&pause=1000&color=8A2BE2&center=true&vCenter=true&width=900&lines=Software+Engineering+Student;Full+Stack+Developer;DotNET+Developer;Open+to+Internships"/>
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&duration=3000&pause=1000&color=8A2BE2&center=true&vCenter=true&width=900&lines=Software+Engineering+Student;Full+Stack+Developer;.NET+Developer;Open+to+Internships"/>
 </p>
 
 <p align="center">
@@ -45,10 +45,11 @@ Software Engineering student at **Guru Nanak Institutions Technical Campus (GNIT
 # Tech Stack
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=java,cs,dotnet,python,html,css,js,mysql,git,github,vscode,visualstudio,eclipse"/>
+<img src="https://skillicons.dev/icons?i=java,cs,dotnet,html,css,js,mysql,git,github,vscode,eclipse"/>
 </p>
 
 ---
+
 
 # Featured Projects
 
@@ -100,7 +101,7 @@ Second Oasis Infobyte internship project.
 
 - AI Boost Participation
 - Google Developer Student Clubs (GDSC)
-  
+- Salesforce Trailhead (In Progress)
 
 ---
 
@@ -170,4 +171,3 @@ OpenTo:
 <p align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=120&color=0:4B0082,100:8A2BE2"/>
 </p>
-
