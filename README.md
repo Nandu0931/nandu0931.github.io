@@ -100,6 +100,15 @@ Second Oasis Infobyte internship project.
 
 # GitHub Analytics
 
+<p align="center">
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Nandu0931&show_icons=true&theme=tokyonight"/>
+<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=Nandu0931&theme=tokyonight"/>
+</p>
+
+<p align="center">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nandu0931&layout=compact&theme=tokyonight"/>
+</p>
+
 # GitHub Contributions
 
 <p align="center">
@@ -109,7 +118,9 @@ Second Oasis Infobyte internship project.
 
 # Trophies
 
-<p align="center"> <img src="https://github-profile-trophy.vercel.app/?username=Nandu0931&theme=flat&no-frame=true&no-bg=true&margin-w=4" alt="M. Shivanandu GitHub Trophies" /> </p>
+<p align="center">
+<img src="https://github-profile-trophy.vercel.app/?username=Nandu0931&theme=algolia&column=4"/>
+</p>
 ---
 
 # Contribution Graph
