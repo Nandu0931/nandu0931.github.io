@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&duration=3000&pause=1000&color=8A2BE2&center=true&vCenter=true&width=900&lines=Software+Engineering+Student;Full+Stack+Developer;AI+%26+Machine+Learning+Enthusiast;C%23+.NET+Developer;Open+to+Internships"/>
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&duration=3000&pause=1000&color=8A2BE2&center=true&vCenter=true&width=900&lines=Software+Engineering+Student;Full+Stack+Developer;AI;.NET+Developer;Open+to+Internships"/>
 </p>
 
 <p align="center">
@@ -100,17 +100,11 @@ Second Oasis Infobyte internship project.
 
 # GitHub Analytics
 
-<p align="center"> <img src="https://github-readme-stats.vercel.app/api?username=Nandu0931&show_icons=true&include_all_commits=true&count_private=true&hide_border=true" alt="M. Shivanandu GitHub Analytics" /> </p>
-
-<p align="center"> <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nandu0931&layout=compact&hide_border=true" alt="M. Shivanandu Top Languages" /> </p>
----
+<p align="center"> <img src="https://github-readme-activity-graph.vercel.app/graph?username=Nandu0931&theme=github-compact&hide_border=true&area=true" alt="M. Shivanandu GitHub Contribution Activity" /> </p>
 
 # Trophies
 
-<p align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=Nandu0931&theme=algolia&column=4"/>
-</p>
-
+<p align="center"> <img src="https://github-profile-trophy.vercel.app/?username=Nandu0931&theme=flat&no-frame=true&no-bg=true&margin-w=4" alt="M. Shivanandu GitHub Trophies" /> </p>
 ---
 
 # Contribution Graph
