@@ -100,15 +100,9 @@ Second Oasis Infobyte internship project.
 
 # GitHub Analytics
 
-<p align="center">
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Nandu0931&show_icons=true&theme=tokyonight"/>
-<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=Nandu0931&theme=tokyonight"/>
-</p>
+<p align="center"> <img src="https://github-readme-stats.vercel.app/api?username=Nandu0931&show_icons=true&include_all_commits=true&count_private=true&hide_border=true" alt="M. Shivanandu GitHub Analytics" /> </p>
 
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nandu0931&layout=compact&theme=tokyonight"/>
-</p>
-
+<p align="center"> <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nandu0931&layout=compact&hide_border=true" alt="M. Shivanandu Top Languages" /> </p>
 ---
 
 # Trophies
@@ -121,9 +115,7 @@ Second Oasis Infobyte internship project.
 
 # Contribution Graph
 
-<p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Nandu0931&theme=tokyo-night"/>
-</p>
+<p align="center"> <img src="https://github-readme-activity-graph.vercel.app/graph?username=Nandu0931&hide_border=true" alt="M. Shivanandu Contribution Graph" /> </p>
 
 ---
 
