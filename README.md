@@ -1,104 +1,303 @@
-# M. Shivanandu
+<!-- ===================== HEADER ===================== -->
 
-<p align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&text=M.%20Shivanandu&fontColor=ffffff&color=0:4B0082,50:6A5ACD,100:8A2BE2"/>
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4B0082,50:6A0DAD,100:1E3A8A&height=220&section=header&text=M%20SHIVANANDU&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%7C%20Full%20Stack%20Developer%20%7C%20AI%2FML%20Enthusiast&descAlignY=60&descSize=18" width="100%"/>
+
+<a href="https://readme-typing-svg.demolab.com">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=9B5DE5&center=true&vCenter=true&width=800&lines=Building+Scalable+Software+Solutions;Java+%7C+Spring+Boot+%7C+MySQL;Full+Stack+Development;AI%2FML+%26+Data+Driven+Applications;DSA+%7C+Problem+Solving+%7C+System+Thinking" />
+</a>
+
+<br/>
+
+<img src="https://img.shields.io/badge/B.Tech-Information%20Technology-6A0DAD?style=for-the-badge&logo=graduation-cap&logoColor=white"/>
+<img src="https://img.shields.io/badge/Batch-2027-4B0082?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/CGPA-7.9-5B21B6?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/India-1E3A8A?style=for-the-badge&logo=googlemaps&logoColor=white"/>
+
+<br/><br/>
+
+<a href="https://nandu0931.github.io">
+<img src="https://img.shields.io/badge/Portfolio-6A0DAD?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+</a>
+<a href="https://www.linkedin.com/">
+<img src="https://img.shields.io/badge/LinkedIn-4B0082?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="mailto:your-email@example.com">
+<img src="https://img.shields.io/badge/Email-5B21B6?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+<a href="https://github.com/Nandu0931">
+<img src="https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=Nandu0931&label=PROFILE%20VIEWS&color=6A0DAD&style=flat-square"/>
+<img src="https://img.shields.io/github/followers/Nandu0931?label=FOLLOWERS&style=flat-square&color=4B0082"/>
+<img src="https://img.shields.io/github/stars/Nandu0931?label=STARS&style=flat-square&color=6A0DAD"/>
+
+</div>
+
+---
+
+# 👨‍💻 About Me
+
+I am **M. Shivanandu**, a B.Tech Information Technology student focused on building reliable, scalable and user-centric software applications.
+
+My primary development interests include **Java, Full Stack Development, Spring Boot, MySQL, JavaScript and AI/ML**.
+
+I enjoy transforming ideas into practical applications while continuously improving my **Data Structures & Algorithms, Object-Oriented Programming and software engineering fundamentals**.
+
+### Engineering Focus
+
+- 💻 Java & Object-Oriented Programming
+- 🌐 Full Stack Web Development
+- ⚙️ Spring Boot & Backend Engineering
+- 🗄️ MySQL & Database Development
+- 🤖 AI / Machine Learning Applications
+- 🧠 Data Structures & Algorithms
+- ☁️ Cloud & AWS-oriented development
+- 🚀 Product-focused software engineering
+
+### Open To
+
+`Software Engineering` `Java Development` `Full Stack Development` `Backend Development` `AI/ML Projects` `Internships` `Graduate Opportunities`
+
+---
+
+# 🛠️ Tech Stack
+
+### Languages
+
+<p>
+<img src="https://skillicons.dev/icons?i=java,js,python,html,css"/>
 </p>
 
-<p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&duration=3000&pause=1000&color=8A2BE2&center=true&vCenter=true&width=900&lines=Software+Engineering+Student;Full+Stack+Developer;AI;.NET+Developer;Open+to+Internships"/>
+### Frontend
+
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,js"/>
 </p>
 
-<p align="center">
-<img src="https://img.shields.io/badge/B.Tech-Information%20Technology-6A5ACD?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/GNITC-Hyderabad-4B0082?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/CGPA-7.9-blueviolet?style=for-the-badge"/>
-<img src="https://komarev.com/ghpvc/?username=Nandu0931&style=for-the-badge&color=blueviolet"/>
+### Backend & Databases
+
+<p>
+<img src="https://skillicons.dev/icons?i=java,spring,mysql"/>
 </p>
 
-<p align="center">
-<a href="https://github.com/Nandu0931"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/></a>
-<a href="https://www.linkedin.com/in/m-shiva-nandu-51105829b"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin"/></a>
-<a href="mailto:shivaonce09@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail"/></a>
-<a href="https://github.com/Nandu0931/portfolio"><img src="https://img.shields.io/badge/Portfolio-8A2BE2?style=for-the-badge"/></a>
+### Cloud, DevOps & Tooling
+
+<p>
+<img src="https://skillicons.dev/icons?i=aws,git,github,eclipse,idea,vscode,tomcat"/>
 </p>
 
 ---
 
-# About Me
+# 🤖 AI / ML Expertise
 
-Software Engineering student at **Guru Nanak Institutions Technical Campus (GNITC)** graduating in **2027**.
-
-- Full Stack Development
-- C# 
-- Java
-- MySQL
-- Problem Solving
-
-**Open To**
-- Software Engineering Internship
-- Full Stack Development
-- .NET Development
-
+| Domain | Proficiency | Details |
+|---|---|---|
+| Machine Learning | Intermediate | Classification, prediction and model evaluation |
+| Data Analytics | Intermediate | Data preprocessing and analytical workflows |
+| OpenCV | Intermediate | Computer vision based experimentation |
+| Weka | Intermediate | ARFF datasets and ML experimentation |
+| NLP | Beginner / Intermediate | Text classification and hate-speech detection |
+| AI Applications | Intermediate | Applying ML concepts to practical projects |
 
 ---
 
-# Tech Stack
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=java,html,css,js,mysql,github,vscode"/>
-</p>
-
----
-
-
-# Featured Projects
+# 🚀 Featured Projects
 
 <details>
-<summary><b>Smart City Route for New Visitors</b></summary>
+<summary><b>🏙️ Smart City Route for New Visitors</b></summary>
 
-| Stack | Java |
+### Smart City Route for New Visitors
+
+A Java-based application designed to help new visitors navigate important locations and routes within a smart-city environment.
+
+| Category | Details |
 |---|---|
-| Scale | Academic |
-| Performance | Optimized |
-| Security | Input Validation |
-| Impact | Smart navigation |
+| Stack | Java, Web Technologies |
+| Scale | Academic / Application Project |
+| Performance | Lightweight route-oriented processing |
+| Security | Input validation and controlled data handling |
+| Impact | Simplifies navigation for new visitors |
+| Repository | [View Repository](https://github.com/Nandu0931) |
 
-Provides routes and information for new city visitors.
+**Engineering Focus**
 
-</details>
-
-<details>
-<summary><b>Online Reservation System</b></summary>
-
-Java-based reservation application with booking and cancellation modules.
-
-</details>
-
-<details>
-<summary><b>OIBSIP Task 1</b></summary>
-
-Oasis Infobyte internship project.
+- Route and location management
+- Visitor-oriented navigation
+- Java application development
+- User-friendly workflow
 
 </details>
 
-<details>
-<summary><b>OIBSIP Task 2</b></summary>
+<br/>
 
-Second Oasis Infobyte internship project.
+<details>
+<summary><b>🎟️ Online Reservation System</b></summary>
+
+### Online Reservation System
+
+A web-based reservation application designed to provide users with an organized way to browse and reserve available services.
+
+| Category | Details |
+|---|---|
+| Stack | Java, Spring Boot, MySQL |
+| Scale | Full Stack Academic Project |
+| Performance | Database-backed request processing |
+| Security | Server-side validation |
+| Impact | Simplifies online reservation workflow |
+| Repository | [View Repository](https://github.com/Nandu0931) |
+
+**Engineering Focus**
+
+- Reservation management
+- Backend API development
+- MySQL database integration
+- Validation and business logic
+
+</details>
+
+<br/>
+
+<details>
+<summary><b>🛡️ Hate Speech Detection</b></summary>
+
+### Hate Speech Detection
+
+A machine-learning based project focused on identifying potentially harmful or hateful text using text-processing and classification techniques.
+
+| Category | Details |
+|---|---|
+| Stack | Python, Machine Learning |
+| Scale | ML / NLP Project |
+| Performance | Classification-based text processing |
+| Security | Text classification workflow |
+| Impact | Automated harmful-content detection |
+| Repository | [View Repository](https://github.com/Nandu0931) |
+
+**Engineering Focus**
+
+- Text preprocessing
+- Feature extraction
+- Machine learning classification
+- NLP experimentation
+
+</details>
+
+<br/>
+
+<details>
+<summary><b>💻 OIBSIP Projects</b></summary>
+
+### OIBSIP Task Projects
+
+Practical software development projects completed as part of the Oasis Infobyte internship/project experience.
+
+| Category | Details |
+|---|---|
+| Stack | Java / Web Technologies |
+| Scale | Internship Projects |
+| Performance | Application-oriented implementation |
+| Security | Input validation |
+| Impact | Practical development experience |
+| Repository | [View Repository](https://github.com/Nandu0931) |
 
 </details>
 
 ---
 
-# Certifications
+# 💼 Experience
 
-- AI Boost Participation
-- Google Developer Student Clubs (GDSC)
+### Software Development / Project Experience
 
+**Academic & Personal Software Projects**  
+`2023 – Present`
+
+Developing practical applications across Java, web development, databases and machine learning.
+
+**Scope**
+
+- Building Java-based applications
+- Developing web applications
+- Working with MySQL databases
+- Implementing object-oriented programming
+- Exploring Spring Boot backend development
+- Practicing Data Structures & Algorithms
+- Developing AI/ML based academic projects
+
+`Java` `Spring Boot` `MySQL` `JavaScript` `HTML` `CSS` `Python` `Machine Learning`
 
 ---
 
-# GitHub Analytics
+# 🏆 Achievements
+
+<div align="center">
+
+| Recognition | Details |
+|---|---|
+| 🎓 B.Tech IT | Guru Nanak Institute of Technology |
+| 📚 Academic Batch | 2027 |
+| 🧠 AI Development | AI Mastery / AI-focused learning |
+| 🌐 Developer Community | Google Developer Student Clubs |
+| 🏗️ Project Development | Multiple Java, Web & AI/ML projects |
+| ☁️ Salesforce Trailhead | Hands-on Salesforce learning |
+
+</div>
+
+---
+
+# 📜 Certifications & Learning
+
+### Google / Developer Community
+
+- AI Mastery Bootcamp
+- Google Developer Student Clubs — BUILD TOGETHER
+- Computer Society of India — BUILD TOGETHER
+
+### Salesforce
+
+- Salesforce Trailhead learning
+- Salesforce platform and development modules
+
+### Continuous Learning
+
+- Java
+- Data Structures & Algorithms
+- Spring Boot
+- Full Stack Development
+- Machine Learning
+- Cloud / AWS
+
+---
+
+# 🧑‍💻 Coding Profiles
+
+<div align="center">
+
+<a href="https://leetcode.com/">
+<img src="https://img.shields.io/badge/LeetCode-111827?style=for-the-badge&logo=leetcode&logoColor=FFA116"/>
+</a>
+
+<a href="https://www.geeksforgeeks.org/">
+<img src="https://img.shields.io/badge/GeeksforGeeks-0F9D58?style=for-the-badge&logo=geeksforgeeks&logoColor=white"/>
+</a>
+
+<a href="https://www.hackerrank.com/">
+<img src="https://img.shields.io/badge/HackerRank-1E3A8A?style=for-the-badge&logo=hackerrank&logoColor=white"/>
+</a>
+
+<a href="https://www.codechef.com/">
+<img src="https://img.shields.io/badge/CodeChef-6A0DAD?style=for-the-badge&logo=codechef&logoColor=white"/>
+</a>
+
+</div>
+
+---
+
+# 📊 GitHub Analytics
 
 <div align="center">
 
@@ -114,13 +313,6 @@ Second Oasis Infobyte internship project.
 
 ---
 
-# GitHub Contributions
-
-<p align="center">
-  <img src="https://brettterpstra.com/contrib/generate?username=Nandu0931&months=12&theme=github-light&width=1000&corner_radius=15" alt="M. Shivanandu GitHub Contributions" />
-</p>
-
-
 # 🏅 GitHub Trophies
 
 <div align="center">
@@ -130,6 +322,7 @@ Second Oasis Infobyte internship project.
 </div>
 
 ---
+
 # 📈 Contribution Activity
 
 <div align="center">
@@ -140,41 +333,40 @@ Second Oasis Infobyte internship project.
 
 ---
 
+# 🐍 Contribution Snake
 
-# Current Focus
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/Nandu0931/Nandu0931/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake"/>
+
+</div>
+
+---
+
+# 🎯 Current Focus
 
 ```yaml
 Learning:
-  - C#
-  - .NET
-  - AI/ML
+  - Data Structures & Algorithms
+  - Advanced Java
+  - Spring Boot
+  - Full Stack Development
+  - Machine Learning
 
 Building:
-  - Full Stack Applications
-  - Java Projects
+  - Java Applications
+  - Full Stack Projects
+  - AI/ML Projects
+  - Portfolio Projects
 
 Exploring:
-  - Cloud Computing
+  - AWS Cloud
+  - Backend Architecture
+  - System Design
   - Open Source
 
-OpenTo:
-  - Internship
-  - Collaboration
-```
-
----
-
-# Connect
-
-- GitHub: https://github.com/Nandu0931
-- LinkedIn: https://www.linkedin.com/in/m-shiva-nandu-51105829b
-- Email: shivaonce09@gmail.com
-- Portfolio: https://github.com/Nandu0931/portfolio
-
----
-
-> "Building software that solves real-world problems through continuous learning."
-
-<p align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=120&color=0:4B0082,100:8A2BE2"/>
-</p>
+Open To:
+  - Software Engineering Internships
+  - Java Developer Opportunities
+  - Full Stack Opportunities
+  - AI/ML Projects
