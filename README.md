@@ -100,7 +100,12 @@ Second Oasis Infobyte internship project.
 
 # GitHub Analytics
 
-<p align="center"> <img src="https://github-readme-activity-graph.vercel.app/graph?username=Nandu0931&theme=github-compact&hide_border=true&area=true" alt="M. Shivanandu GitHub Contribution Activity" /> </p>
+# GitHub Contributions
+
+<p align="center">
+  <img src="https://brettterpstra.com/contrib/generate?username=Nandu0931&months=12&theme=github-light&width=1000&corner_radius=15" alt="M. Shivanandu GitHub Contributions" />
+</p>
+
 
 # Trophies
 
