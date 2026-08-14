@@ -29,39 +29,27 @@
 Software Engineering student at **Guru Nanak Institutions Technical Campus (GNITC)** graduating in **2027**.
 
 - Full Stack Development
-- C# & .NET
+- C# 
 - Java
-- Python
-- AI & Machine Learning
-- SQL & MySQL
+- MySQL
 - Problem Solving
 
 **Open To**
 - Software Engineering Internship
 - Full Stack Development
 - .NET Development
-- AI/ML Projects
+
 
 ---
 
 # Tech Stack
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=java,cs,dotnet,python,html,css,js,mysql,git,github,vscode,visualstudio,eclipse"/>
+<img src="https://skillicons.dev/icons?i=java,html,css,js,mysql,github,vscode"/>
 </p>
 
 ---
 
-# AI / ML Expertise
-
-| Domain | Proficiency | Details |
-|---------|------------|---------|
-| Machine Learning | Intermediate | Classification & Prediction |
-| NLP | Intermediate | Hate Speech Detection |
-| Python | Intermediate | ML implementation |
-| Data Processing | Intermediate | Cleaning & preprocessing |
-
----
 
 # Featured Projects
 
@@ -87,13 +75,6 @@ Java-based reservation application with booking and cancellation modules.
 </details>
 
 <details>
-<summary><b>Hate Speech Detection</b></summary>
-
-Machine Learning model for classifying harmful online text.
-
-</details>
-
-<details>
 <summary><b>OIBSIP Task 1</b></summary>
 
 Oasis Infobyte internship project.
@@ -113,7 +94,7 @@ Second Oasis Infobyte internship project.
 
 - AI Boost Participation
 - Google Developer Student Clubs (GDSC)
-- Salesforce Trailhead (In Progress)
+
 
 ---
 
