@@ -5,7 +5,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4B0082,50:6A0DAD,100:1E3A8A&height=220&section=header&text=M%20SHIVANANDU&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%7C%20Full%20Stack%20Developer%20%7C%20AI%2FML%20Enthusiast&descAlignY=60&descSize=18" width="100%"/>
 
 <a href="https://readme-typing-svg.demolab.com">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=9B5DE5&center=true&vCenter=true&width=800&lines=Building+Scalable+Software+Solutions;Java+%7C+Spring+Boot+%7C+MySQL;Full+Stack+Development;AI%2FML+%26+Data+Driven+Applications;DSA+%7C+Problem+Solving+%7C+System+Thinking" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=9B5DE5&center=true&vCenter=true&width=800&lines=Building+Scalable+Software+Solutions;Java+%7C+MySQL;Full+Stack+Development" />
 </a>
 
 <br/>
@@ -44,24 +44,18 @@
 
 I am **M. Shivanandu**, a B.Tech Information Technology student focused on building reliable, scalable and user-centric software applications.
 
-My primary development interests include **Java, Full Stack Development, Spring Boot, MySQL, JavaScript and AI/ML**.
-
-I enjoy transforming ideas into practical applications while continuously improving my **Data Structures & Algorithms, Object-Oriented Programming and software engineering fundamentals**.
+My primary development interests include **Java, Full Stack Development,  MySQL, JavaScript**.
 
 ### Engineering Focus
 
-- 💻 Java & Object-Oriented Programming
+- 💻 Java 
 - 🌐 Full Stack Web Development
-- ⚙️ Spring Boot & Backend Engineering
-- 🗄️ MySQL & Database Development
-- 🤖 AI / Machine Learning Applications
-- 🧠 Data Structures & Algorithms
-- ☁️ Cloud & AWS-oriented development
+- 🗄️ MySQL
 - 🚀 Product-focused software engineering
 
 ### Open To
 
-`Software Engineering` `Java Development` `Full Stack Development` `Backend Development` `AI/ML Projects` `Internships` `Graduate Opportunities`
+`Software Engineering` `Java Development` `Full Stack Development`  `Internships` `Graduate Opportunities`
 
 ---
 
@@ -70,7 +64,7 @@ I enjoy transforming ideas into practical applications while continuously improv
 ### Languages
 
 <p>
-<img src="https://skillicons.dev/icons?i=java,js,python,html,css"/>
+<img src="https://skillicons.dev/icons?i=java,js,html,css"/>
 </p>
 
 ### Frontend
@@ -82,29 +76,17 @@ I enjoy transforming ideas into practical applications while continuously improv
 ### Backend & Databases
 
 <p>
-<img src="https://skillicons.dev/icons?i=java,spring,mysql"/>
+<img src="https://skillicons.dev/icons?i=java,mysql"/>
 </p>
 
-### Cloud, DevOps & Tooling
+###  Tooling
 
 <p>
-<img src="https://skillicons.dev/icons?i=aws,git,github,eclipse,idea,vscode,tomcat"/>
+<img src="https://skillicons.dev/icons?i=github,intellj,vscode"/>
 </p>
 
 ---
 
-# 🤖 AI / ML Expertise
-
-| Domain | Proficiency | Details |
-|---|---|---|
-| Machine Learning | Intermediate | Classification, prediction and model evaluation |
-| Data Analytics | Intermediate | Data preprocessing and analytical workflows |
-| OpenCV | Intermediate | Computer vision based experimentation |
-| Weka | Intermediate | ARFF datasets and ML experimentation |
-| NLP | Beginner / Intermediate | Text classification and hate-speech detection |
-| AI Applications | Intermediate | Applying ML concepts to practical projects |
-
----
 
 # 🚀 Featured Projects
 
@@ -160,35 +142,6 @@ A web-based reservation application designed to provide users with an organized 
 
 </details>
 
-<br/>
-
-<details>
-<summary><b>🛡️ Hate Speech Detection</b></summary>
-
-### Hate Speech Detection
-
-A machine-learning based project focused on identifying potentially harmful or hateful text using text-processing and classification techniques.
-
-| Category | Details |
-|---|---|
-| Stack | Python, Machine Learning |
-| Scale | ML / NLP Project |
-| Performance | Classification-based text processing |
-| Security | Text classification workflow |
-| Impact | Automated harmful-content detection |
-| Repository | [View Repository](https://github.com/Nandu0931) |
-
-**Engineering Focus**
-
-- Text preprocessing
-- Feature extraction
-- Machine learning classification
-- NLP experimentation
-
-</details>
-
-<br/>
-
 <details>
 <summary><b>💻 OIBSIP Projects</b></summary>
 
@@ -216,7 +169,7 @@ Practical software development projects completed as part of the Oasis Infobyte 
 **Academic & Personal Software Projects**  
 `2023 – Present`
 
-Developing practical applications across Java, web development, databases and machine learning.
+Developing practical applications across Java, web development, databases.
 
 **Scope**
 
@@ -224,11 +177,8 @@ Developing practical applications across Java, web development, databases and ma
 - Developing web applications
 - Working with MySQL databases
 - Implementing object-oriented programming
-- Exploring Spring Boot backend development
-- Practicing Data Structures & Algorithms
-- Developing AI/ML based academic projects
 
-`Java` `Spring Boot` `MySQL` `JavaScript` `HTML` `CSS` `Python` `Machine Learning`
+`Java` 'C#' `MySQL` `JavaScript` `HTML` `CSS` 
 
 ---
 
@@ -240,10 +190,8 @@ Developing practical applications across Java, web development, databases and ma
 |---|---|
 | 🎓 B.Tech IT | Guru Nanak Institute of Technology |
 | 📚 Academic Batch | 2027 |
-| 🧠 AI Development | AI Mastery / AI-focused learning |
 | 🌐 Developer Community | Google Developer Student Clubs |
-| 🏗️ Project Development | Multiple Java, Web & AI/ML projects |
-| ☁️ Salesforce Trailhead | Hands-on Salesforce learning |
+
 
 </div>
 
@@ -255,47 +203,15 @@ Developing practical applications across Java, web development, databases and ma
 
 - AI Mastery Bootcamp
 - Google Developer Student Clubs — BUILD TOGETHER
-- Computer Society of India — BUILD TOGETHER
-
-### Salesforce
-
-- Salesforce Trailhead learning
-- Salesforce platform and development modules
 
 ### Continuous Learning
 
 - Java
-- Data Structures & Algorithms
-- Spring Boot
 - Full Stack Development
-- Machine Learning
-- Cloud / AWS
+
 
 ---
 
-# 🧑‍💻 Coding Profiles
-
-<div align="center">
-
-<a href="https://leetcode.com/">
-<img src="https://img.shields.io/badge/LeetCode-111827?style=for-the-badge&logo=leetcode&logoColor=FFA116"/>
-</a>
-
-<a href="https://www.geeksforgeeks.org/">
-<img src="https://img.shields.io/badge/GeeksforGeeks-0F9D58?style=for-the-badge&logo=geeksforgeeks&logoColor=white"/>
-</a>
-
-<a href="https://www.hackerrank.com/">
-<img src="https://img.shields.io/badge/HackerRank-1E3A8A?style=for-the-badge&logo=hackerrank&logoColor=white"/>
-</a>
-
-<a href="https://www.codechef.com/">
-<img src="https://img.shields.io/badge/CodeChef-6A0DAD?style=for-the-badge&logo=codechef&logoColor=white"/>
-</a>
-
-</div>
-
----
 
 # 📊 GitHub Analytics
 
@@ -333,35 +249,19 @@ Developing practical applications across Java, web development, databases and ma
 
 ---
 
-# 🐍 Contribution Snake
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/Nandu0931/Nandu0931/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake"/>
-
-</div>
-
----
-
 # 🎯 Current Focus
 
 ```yaml
 Learning:
-  - Data Structures & Algorithms
-  - Advanced Java
-  - Spring Boot
   - Full Stack Development
   - Machine Learning
 
 Building:
   - Java Applications
   - Full Stack Projects
-  - AI/ML Projects
   - Portfolio Projects
 
 Exploring:
-  - AWS Cloud
-  - Backend Architecture
   - System Design
   - Open Source
 
@@ -369,4 +269,4 @@ Open To:
   - Software Engineering Internships
   - Java Developer Opportunities
   - Full Stack Opportunities
-  - AI/ML Projects
+  
