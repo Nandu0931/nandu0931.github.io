@@ -5,7 +5,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4B0082,50:6A0DAD,100:1E3A8A&height=220&section=header&text=M%20SHIVANANDU&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%7C%20Full%20Stack%20Developer%20%7C%20AI%2FML%20Enthusiast&descAlignY=60&descSize=18" width="100%"/>
 
 <a href="https://readme-typing-svg.demolab.com">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=9B5DE5&center=true&vCenter=true&width=800&lines=Building+Scalable+Software+Solutions;Java+%7C+MySQL;Full+Stack+Development" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=9B5DE5&center=true&vCenter=true&width=800&lines=Building+Scalable+Software+Solutions;Java+MySQL;Full+Stack+Development" />
 </a>
 
 <br/>
@@ -213,40 +213,62 @@ Developing practical applications across Java, web development, databases.
 ---
 
 
-# 📊 GitHub Analytics
+
+<h2 align="center">📊 GitHub Analytics</h2>
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Nandu0931&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=9B5DE5&icon_color=7C3AED&text_color=FFFFFF" height="180"/>
+  <!-- GitHub Stats -->
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=Nandu0931&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true"
+    alt="GitHub Stats"
+    height="180"
+  />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nandu0931&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=9B5DE5&text_color=FFFFFF" height="180"/>
+  <!-- Top Languages -->
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nandu0931&layout=compact&langs_count=8&theme=tokyonight&hide_border=true"
+    alt="Top Languages"
+    height="180"
+  />
 
-<br/>
+  <br><br>
 
-<img src="https://streak-stats.demolab.com?user=Nandu0931&theme=tokyonight&hide_border=true&background=0D1117&ring=9B5DE5&fire=7C3AED&currStreakLabel=FFFFFF" />
+  <!-- GitHub Streak -->
+  <img
+    src="https://streak-stats.demolab.com/?user=Nandu0931&theme=tokyonight&hide_border=true"
+    alt="GitHub Streak"
+    height="180"
+  />
+
+</div>
+
+
+<h2 align="center">🏅 GitHub Trophies</h2>
+
+<div align="center">
+
+<img
+  src="https://github-profile-trophy.vercel.app/?username=Nandu0931&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1"
+  alt="GitHub Trophies"
+/>
 
 </div>
 
 ---
 
-# 🏅 GitHub Trophies
+
+<h2 align="center">📈 Contribution Activity</h2>
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=Nandu0931&theme=darkhub&no-frame=true&no-bg=true&margin-w=8&row=1"/>
+<img
+  src="https://github-readme-activity-graph.vercel.app/graph?username=Nandu0931&theme=tokyo-night&hide_border=true"
+  alt="GitHub Contribution Activity Graph"
+  width="100%"
+/>
 
 </div>
-
----
-
-# 📈 Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Nandu0931&bg_color=0D1117&color=FFFFFF&line=9B5DE5&point=7C3AED&area=true&hide_border=true" width="100%"/>
-
-</div>
-
 ---
 
 # 🎯 Current Focus
