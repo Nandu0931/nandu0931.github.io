@@ -1,74 +1,249 @@
+<!-- ===================== HEADER ===================== -->
+
 <div align="center">
 
-# M. SHIVA NANDU
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4B0082,50:6A0DAD,100:1E3A8A&height=220&section=header&text=M%20SHIVANANDU&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%7C%20Full%20Stack%20Developer%20%7C%20&descAlignY=60&descSize=18" width="100%"/>
 
-**Java Developer | B.Tech Information Technology Student**
+<a href="https://readme-typing-svg.demolab.com">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=9B5DE5&center=true&vCenter=true&width=800&lines=Building+Scalable+Software+Solutions;Java+MySQL;Full+Stack+Development" />
+</a>
 
-Hyderabad, India · 2027 Batch
+<br/>
 
-[GitHub](https://github.com/Nandu0931) · [LinkedIn](https://www.linkedin.com/in/m-shiva-nandu-51105829b/) · [Portfolio](https://nandu0931.github.io/)
+<img src="https://img.shields.io/badge/B.Tech-Information%20Technology-6A0DAD?style=for-the-badge&logo=graduation-cap&logoColor=white"/>
+<img src="https://img.shields.io/badge/Batch-2027-4B0082?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/CGPA-7.9-5B21B6?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/India-1E3A8A?style=for-the-badge&logo=googlemaps&logoColor=white"/>
+
+<br/><br/>
+
+<a href="https://nandu0931.github.io">
+<img src="https://img.shields.io/badge/Portfolio-6A0DAD?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+</a>
+<a href="https://www.linkedin.com/">
+<img src="https://img.shields.io/badge/LinkedIn-4B0082?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="mailto:your-email@example.com">
+<img src="https://img.shields.io/badge/Email-5B21B6?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+<a href="https://github.com/Nandu0931">
+<img src="https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=Nandu0931&label=PROFILE%20VIEWS&color=6A0DAD&style=flat-square"/>
+<img src="https://img.shields.io/github/followers/Nandu0931?label=FOLLOWERS&style=flat-square&color=4B0082"/>
+<img src="https://img.shields.io/github/stars/Nandu0931?label=STARS&style=flat-square&color=6A0DAD"/>
 
 </div>
 
 ---
 
-## About
+# 👨‍💻 About Me
 
-I am a B.Tech Information Technology student at Guru Nanak Institute of Technology, graduating in 2027. I am focused on Java development, object-oriented programming, database fundamentals, and building practical software applications.
+I am **M. Shivanandu**, a B.Tech Information Technology student focused on building reliable, scalable and user-centric software applications.
 
-I enjoy learning by developing projects and strengthening my problem-solving and programming skills. I am currently seeking opportunities to learn, contribute, and grow in a software development team.
+My primary development interests include **Java, Full Stack Development,  MySQL, JavaScript**.
 
-## Technical Skills
+### Engineering Focus
 
-- **Programming:** Java, C#
-- **Core Concepts:** Object-Oriented Programming (OOP), Data Structures and Algorithms (learning)
-- **Web:** HTML, CSS, JavaScript
-- **Database:** MySQL
-- **Tools:** IntelliJ IDEA, Visual Studio Code, GitHub
+- 💻 Java 
+- 🌐 Full Stack Web Development
+- 🗄️ MySQL
+- 🚀 Product-focused software engineering
 
-## Selected Projects
+### Open To
 
-### Digital Library Management System
-A desktop-based library management application.
+`Software Engineering` `Java Development` `Full Stack Development`  `Internships` `Graduate Opportunities`
 
-- **Technologies:** Java, Java Swing, JDBC, MySQL
-- **Focus:** Library records and database-connected application workflows.
+---
 
-### Next Gen Smart City Route
-An academic project focused on helping users explore routes and important locations.
+# 🛠️ Tech Stack
 
-- **Technologies:** Java, SQL, JDBC, HTML, CSS
-- **Focus:** Route-related information and application workflows.
+### Languages
+
+<p>
+<img src="https://skillicons.dev/icons?i=java,js,html,css"/>
+</p>
+
+### Frontend
+
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,js"/>
+</p>
+
+### Backend & Databases
+
+<p>
+<img src="https://skillicons.dev/icons?i=java,mysql"/>
+</p>
+
+###  Tooling
+
+<p>
+<img src="https://skillicons.dev/icons?i=github,intellj,vscode"/>
+</p>
+
+---
+
+
+# 🚀 Featured Projects
+
+<details>
+<summary><b>🏙️ Smart City Route for New Visitors</b></summary>
+
+### Smart City Route for New Visitors
+
+A Java-based application designed to help new visitors navigate important locations and routes within a smart-city environment.
+
+| Category | Details |
+|---|---|
+| Stack | Java, Web Technologies |
+| Scale | Academic / Application Project |
+| Performance | Lightweight route-oriented processing |
+| Security | Input validation and controlled data handling |
+| Impact | Simplifies navigation for new visitors |
+| Repository | [View Repository](https://github.com/Nandu0931) |
+
+**Engineering Focus**
+
+- Route and location management
+- Visitor-oriented navigation
+- Java application development
+- User-friendly workflow
+
+</details>
+
+<br/>
+
+<details>
+<summary><b>🎟️ Online Reservation System</b></summary>
 
 ### Online Reservation System
-An application project focused on an online reservation workflow.
 
-- **Technologies:** Add or confirm the exact technologies used before publishing.
-- **Focus:** Reservation-related user flows and application logic.
+A web-based reservation application designed to provide users with an organized way to browse and reserve available services.
 
-> Add a direct repository link and a short, verified description for each project before publishing. Do not use the profile homepage as a substitute for a project repository link.
+| Category | Details |
+|---|---|
+| Stack | Java, Spring Boot, MySQL |
+| Scale | Full Stack Academic Project |
+| Performance | Database-backed request processing |
+| Security | Server-side validation |
+| Impact | Simplifies online reservation workflow |
+| Repository | [View Repository](https://github.com/Nandu0931) |
 
-## Certifications & Internship Completion
+**Engineering Focus**
 
-- **Web Development (JavaScript) — EWB Course**  
-  Internship Completion Certificate.
+- Reservation management
+- Backend API development
+- MySQL database integration
+- Validation and business logic
 
-- **Java Development — OASIS INFOBYTE**  
-  Certificate.
+</details>
 
-## Education
+<details>
+<summary><b>💻 OIBSIP Projects</b></summary>
 
-**Bachelor of Technology (B.Tech), Information Technology**  
-Guru Nanak Institute of Technology  
-2023–2027 · CGPA: 7.9/10
+### OIBSIP Task Projects
 
-## Career Interests
+Practical software development projects completed as part of the Oasis Infobyte internship/project experience.
 
-Java Development · Software Engineering · Backend Development · Entry-Level Software Developer Opportunities
+| Category | Details |
+|---|---|
+| Stack | Java / Web Technologies |
+| Scale | Internship Projects |
+| Performance | Application-oriented implementation |
+| Security | Input validation |
+| Impact | Practical development experience |
+| Repository | [View Repository](https://github.com/Nandu0931) |
 
-## Contact
+</details>
 
-- **GitHub:** https://github.com/Nandu0931
-- **LinkedIn:** https://www.linkedin.com/in/m-shiva-nandu-51105829b/
-- **Portfolio:** https://nandu0931.github.io/
+---
 
+# 💼 Experience
+
+### Software Development / Project Experience
+
+**Academic & Personal Software Projects**  
+`2023 – Present`
+
+Developing practical applications across Java, web development, databases.
+
+**Scope**
+
+- Building Java-based applications
+- Developing web applications
+- Working with MySQL databases
+- Implementing object-oriented programming
+
+`Java` 'C#' `MySQL` `JavaScript` `HTML` `CSS` 
+
+---
+
+# 🏆 Achievements
+
+<div align="center">
+
+| Recognition | Details |
+|---|---|
+| 🎓 B.Tech IT | Guru Nanak Institute of Technology |
+| 📚 Academic Batch | 2027 |
+| 🌐 Developer Community | Google Developer Student Clubs |
+
+
+</div>
+
+---
+
+# 📜 Certifications & Learning
+
+### Google / Developer Community
+
+- Web Development (JavaScript) Internship Completion — EWB Course
+- Java Development — Oasis Infobyte
+
+
+### Continuous Learning
+
+- Java
+- Full Stack Development
+
+---
+
+
+<h2 align="center">📈 Contribution Activity</h2>
+
+<div align="center">
+
+<img
+  src="https://github-readme-activity-graph.vercel.app/graph?username=Nandu0931&theme=tokyo-night&hide_border=true"
+  alt="GitHub Contribution Activity Graph"
+  width="100%"
+/>
+
+</div>
+---
+
+# 🎯 Current Focus
+
+```yaml
+Learning:
+  - Full Stack Development
+  - Machine Learning
+
+Building:
+  - Java Applications
+  - Full Stack Projects
+  - Portfolio Projects
+
+Exploring:
+  - System Design
+  - Open Source
+
+Open To:
+  - Software Engineering Internships
+  - Java Developer Opportunities
+  - Full Stack Opportunities
+  
