@@ -1,67 +1,74 @@
-div align="center">Hi there, I'm M. Shiva Nandu 👋
-🎓 B.Tech Information Technology student at Guru Nanak Institute of Technology, Hyderabad
-💻 Aspiring Java Developer
-🚀 Interested in Java, SQL, OOP, DSA, and Web Development
-📚 Preparing for software engineering internships and entry-level opportunities  
-<a href="https://nandu0931.github.io/">
-  <img src="https://img.shields.io/badge/Portfolio-Visit-6A0DAD?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
-</a>
-<a href="https://www.linkedin.com/in/m-shiva-nandu-51105829b/">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
-<a href="https://github.com/Nandu0931">
-  <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-</a></div>👨‍💻 About Me
-- 🔭 I’m working on Java and database-based application projects.
-- 🌱 Currently learning Data Structures & Algorithms and improving my Java skills.
-- 💡 Interested in building practical, user-friendly software applications.
-- 🤝 Looking for software development internships and entry-level opportunities.
-- 🎓 B.Tech IT, 2023–2027 | CGPA: 7.9/10
-- 📍 Hyderabad, India
-🛠️ Tech Stack
-Programming Languages
+<div align="center">
 
+# M. SHIVA NANDU
 
+**Java Developer | B.Tech Information Technology Student**
 
-Web Development
+Hyderabad, India · 2027 Batch
 
+[GitHub](https://github.com/Nandu0931) · [LinkedIn](https://www.linkedin.com/in/m-shiva-nandu-51105829b/) · [Portfolio](https://nandu0931.github.io/)
 
-Database
+</div>
 
+---
 
-Tools
+## About
 
+I am a B.Tech Information Technology student at Guru Nanak Institute of Technology, graduating in 2027. I am focused on Java development, object-oriented programming, database fundamentals, and building practical software applications.
 
+I enjoy learning by developing projects and strengthening my problem-solving and programming skills. I am currently seeking opportunities to learn, contribute, and grow in a software development team.
 
-🚀 Featured Projects
-📚 Digital Library Management System
-A Java desktop application designed to organize and manage library records.
-- Technologies: Java, Java Swing, JDBC, MySQL
-- Focus: Library record management and database connectivity.
-- Repository: View on GitHub
-🏙️ Next Gen Smart City Route
-A project focused on helping new visitors explore routes and important locations in a smart-city environment.
-- Technologies: Java, SQL, JDBC, HTML, CSS
-- Focus: Route and location information with a visitor-oriented workflow.
-- Repository: View on GitHub
-🎟️ Online Reservation System
-An application concept for organizing the process of viewing and making reservations.
-- Technologies: Project technology details can be added after confirming the exact stack.
-- Focus: Reservation workflow and application development.
-- Repository: View on GitHub
-Replace the repository links above with the direct links to each project repository when available.
+## Technical Skills
 
-📜 Certifications
-- Web Development (JavaScript) Internship Completion — EWB Course
-- Java Development — Oasis Infobyte
-🎓 Education
-Bachelor of Technology — Information Technology
-Guru Nanak Institute of Technology, Hyderabad
-2023–2027 | CGPA: 7.9/10
-📊 GitHub Stats
-<div align="center"><img height="165" src="https://github-readme-stats.vercel.app/api?username=Nandu0931&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nandu0931&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/><img src="https://github-readme-streak-stats.herokuapp.com/?user=Nandu0931&theme=tokyonight&hide_border=true" alt="GitHub Streak"/></div>🤝 Connect With Me
-- LinkedIn: M. Shiva Nandu
-- GitHub: Nandu0931
-- Portfolio: nandu0931.github.io
-⭐ Feel free to explore my repositories and connect with me!
+- **Programming:** Java, C#
+- **Core Concepts:** Object-Oriented Programming (OOP), Data Structures and Algorithms (learning)
+- **Web:** HTML, CSS, JavaScript
+- **Database:** MySQL
+- **Tools:** IntelliJ IDEA, Visual Studio Code, GitHub
+
+## Selected Projects
+
+### Digital Library Management System
+A desktop-based library management application.
+
+- **Technologies:** Java, Java Swing, JDBC, MySQL
+- **Focus:** Library records and database-connected application workflows.
+
+### Next Gen Smart City Route
+An academic project focused on helping users explore routes and important locations.
+
+- **Technologies:** Java, SQL, JDBC, HTML, CSS
+- **Focus:** Route-related information and application workflows.
+
+### Online Reservation System
+An application project focused on an online reservation workflow.
+
+- **Technologies:** Add or confirm the exact technologies used before publishing.
+- **Focus:** Reservation-related user flows and application logic.
+
+> Add a direct repository link and a short, verified description for each project before publishing. Do not use the profile homepage as a substitute for a project repository link.
+
+## Certifications & Internship Completion
+
+- **Web Development (JavaScript) — EWB Course**  
+  Internship Completion Certificate.
+
+- **Java Development — OASIS INFOBYTE**  
+  Certificate.
+
+## Education
+
+**Bachelor of Technology (B.Tech), Information Technology**  
+Guru Nanak Institute of Technology  
+2023–2027 · CGPA: 7.9/10
+
+## Career Interests
+
+Java Development · Software Engineering · Backend Development · Entry-Level Software Developer Opportunities
+
+## Contact
+
+- **GitHub:** https://github.com/Nandu0931
+- **LinkedIn:** https://www.linkedin.com/in/m-shiva-nandu-51105829b/
+- **Portfolio:** https://nandu0931.github.io/
+
