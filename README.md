@@ -82,7 +82,7 @@ My primary development interests include **Java, Full Stack Development,  MySQL,
 ###  Tooling
 
 <p>
-<img src="https://skillicons.dev/icons?i=github,intellj,vscode"/>
+<img src="https://skillicons.dev/icons?i=github,intellj"/>
 </p>
 
 ---
