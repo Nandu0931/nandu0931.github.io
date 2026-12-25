@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4B0082,50:6A0DAD,100:1E3A8A&height=220&section=header&text=M%20SHIVANANDU&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%7C%20Full%20Stack%20Developer%20%7C%20AI%2FML%20Enthusiast&descAlignY=60&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4B0082,50:6A0DAD,100:1E3A8A&height=220&section=header&text=M%20SHIVANANDU&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%7C%20Full%20Stack%20Developer%20%7C%20&descAlignY=60&descSize=18" width="100%"/>
 
 <a href="https://readme-typing-svg.demolab.com">
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=9B5DE5&center=true&vCenter=true&width=800&lines=Building+Scalable+Software+Solutions;Java+MySQL;Full+Stack+Development" />
